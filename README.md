@@ -25,7 +25,7 @@ Me gusta comprender cómo funcionan los sistemas desde sus fundamentos: desde el
   ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=plastic&logo=visualstudiocode&logoColor=white)
 
 ## 🔗 Contact Me 🚬
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/TU-USUARIO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge)](https://www.linkedin.com/in/luis-arturo-cucho-garcia-7a66602b9/)
 [![Correo](https://img.shields.io/badge/CORREO-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:luis.cucho719@gmail.com)
 [![facebook](https://img.shields.io/badge/CORREO-blue?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/larturo.cuchogarcia)
 
